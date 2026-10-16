@@ -1,7 +1,13 @@
-# HA Entity Migrations
+# Home Assistant Entity Migrations Wiki
 
-Offline planning for role and hardware entity migrations.
+An offline, read-only planner for moving logical roles between physical channels.
+This checked-in wiki is the versioned source. Hosted wiki publication is separate.
 
-[English guide](https://github.com/ha-homelab/ha-entity-migrations/blob/main/README.md) · [Русское руководство](https://github.com/ha-homelab/ha-entity-migrations/blob/main/README.ru.md)
+- [Русская главная](https://github.com/ha-homelab/ha-entity-migrations/wiki/Home-ru)
+- [Installation and commands](https://github.com/ha-homelab/ha-entity-migrations/wiki/Installation)
+- [Model and examples](https://github.com/ha-homelab/ha-entity-migrations/wiki/Model)
+- [Troubleshooting and limitations](https://github.com/ha-homelab/ha-entity-migrations/wiki/Troubleshooting)
+- [Project README](https://github.com/ha-homelab/ha-entity-migrations/blob/main/README.md)
 
-Examples are synthetic. The tool produces reviewable plans and does not control Home Assistant.
+All examples are synthetic. A ready result is bounded by supplied files and
+explicit declarations. There is no apply command or connection to a real home.
